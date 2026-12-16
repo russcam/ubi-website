@@ -4,6 +4,7 @@ There are several tools and plugins available to support UBI data capture and an
 
 * :material-link: [Amazon OpenSearch Ingestion blueprint](#amazon-opensearch-ingestion-blueprint) for creating Amazon OpenSearch Ingestion pipeline to support persisting UBI events and queries.
 * :material-link: [OpenSearch UBI plugin](#ubi-plugin-for-opensearch) for facilitating the capture of UBI queries and events in OpenSearch.
+* :material-link: [Releval OpenSearch plugin](#releval-opensearch-plugin) tracks queries and the order of search results in Releval.
 * :material-link: [OpenSearch Search Relevance Workbench](https://docs.opensearch.org/docs/latest/search-plugins/search-relevance/using-search-relevance-workbench/) leverages UBI for implicit judgments.
 * :material-link: [Kata 7: Team Draft Interleaving A/B Tests](https://github.com/o19s/chorus-opensearch-edition/blob/main/katas/007_configure_AB_with_TDI.md/) teaches you to use UBI data to power your A/B tests using Team Draft Interleaving.
 * :material-link: [Elasticsearch UBI Plugin](#ubi-plugin-for-elasticsearch) for facilitating the capture of UBI queries and events in Elasticsearch.
@@ -124,6 +125,12 @@ To see these events, check the `ubi_queries` and `ubi_events` indexes:
 curl http://localhost:9200/ubi_queries/_search
 curl http://localhost:9200/ubi_events/_search
 ```
+
+## Releval OpenSearch Plugin
+
+The [Releval OpenSearch plugin](https://releval.co/docs/user-behavior-insights/opensearch-plugin/) tracks searches that include `ext.releval`. It sends the query to Releval in the background, along with the result IDs in the order OpenSearch returned them.
+
+Pass the `query_id` from the search response to Releval's browser tracker to link impressions and clicks to the original query.
 
 ## UBI Plugin for Elasticsearch
 
