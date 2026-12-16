@@ -1,5 +1,14 @@
 # UBI News
 
+## [An OpenSearch plugin for Releval](https://releval.co/blog/releval-opensearch-plugin-1-0/) - December 12, 2026
+
+[Releval](https://releval.co/) search engine-agnostic platform for evaluating, tracking and improving search relevance, with support for the UBI standard. 
+
+Its open source [OpenSearch plugin](https://releval.co/docs/user-behavior-insights/opensearch-plugin/) captures search queries and their results directly from OpenSearch,
+combining them with client-side events captured by [Releval's browser tracker](https://releval.co/docs/user-behavior-insights/browser-tracker/).
+Backed by ClickHouse, Releval enables search teams to analyse user behaviour at scale, curate representative query sets and establish a continuous feedback loop between production
+search usage and relevance evaluation.
+
 ## [Elasticsearch plugin for UBI: Analyze user data in Kibana](https://www.elastic.co/search-labs/blog/elasticsearch-plugin-user-behavior-data-kibana) - September 26, 2025
 
 Discover how to capture user behavior data using the Elasticsearch plugin for UBI and build a custom dashboard in Kibana to analyze it. 
